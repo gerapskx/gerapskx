@@ -1,2 +1,2 @@
-<h1 align="center">Hi there, I'm Gerardo Flores-Iga 👋</h1>
+<h1 align="center">Hi, this is the personal github of Gerardo Flores-Iga </h1>
 
